@@ -1,5 +1,5 @@
 {% set name = "plantcv" %}
-{% set version = "4.11.3" %}
+{% set version = "4.11.4" %}
 {% set python_min = "3.10" %}
 
 
@@ -8,8 +8,8 @@ package:
   version: "{{ version }}"
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: cec2239711c05765fd0166c6db62fb58f6d2fb9b4a16a83b4c5c622eb3b2bf03
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 3984ce51ccb1e79bf140ec974a4748e07444c32fca0ea6728a2657cee9e0bbf3
   patches:
     - 0001-Patch-pyproject.patch
 
