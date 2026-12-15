@@ -27,7 +27,7 @@ requirements:
   run:
     - matplotlib-base >=1.5
     - numpy >=1.26
-    - opencv >=4.11,<5[build=*headless*]
+    - opencv >=4.11,<5
     - pandas !=3.0.4
     - python >={{ python_min }}
     - python-dateutil
@@ -60,7 +60,7 @@ test:
   requires:
     - python {{ python_min }}
     - pip
-    - libopencv[build=*headless*]
+    - libopencv *=headless*
 
 about:
   home: https://plantcv.org
