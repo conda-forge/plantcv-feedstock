@@ -1,12 +1,12 @@
 diff --git a/pyproject.toml b/pyproject.toml
-index 5427aaea..b47c82a2 100644
 --- a/pyproject.toml
 +++ b/pyproject.toml
-@@ -21,7 +21,6 @@ dependencies = [
+@@ -21,8 +21,6 @@ dependencies = [
      "scikit-learn",
      "dask",
      "dask-jobqueue",
--    "opencv-python-headless <= 4.12",
+-    "opencv-python-headless >= 4.11, < 5",
+-    "opencv-contrib-python-headless >= 4.11, < 5",
      "xarray >= 2022.11.0",
      "statsmodels",
-     "altair < 6",
+     "altair",
